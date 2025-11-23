@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+h2{
+    text-align: center;
+}
+.container {
+    max-width: 600px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: bluelight;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+/* .std::before,
+        .std::after {
+            content: "";
+            position: absolute;
+            height: 2px; 
+             background-color: #007bff; 
+             top: 50%;
+            transform: translateY(-50%);
+            width: 100px; 
+        }
+
+        .std::before {
+            left: 0;
+            margin-left: -110px; Space between line and text 
+        }
+
+        .std::after {
+            right: 0;
+            margin-right: -110px;
+        } */

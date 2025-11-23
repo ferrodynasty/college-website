@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <Meta charset ="utf-8">
+        <meta name ="viewport" content = "width=device-width, initial-scale=1.0">
+        <title>Application Form</title>  
+        <link rel="stylesheet" href="apply.css">
+        </head>
+        <body>
+            <div class="container">
+                <h2>Application Form</h2>
+            <p class="std">Student Details</p>
+                <form class="form">
+                    <label for =name>Full Name</label><br>
+                    <input type="text" id="name" name="name" placeholder="enter your full name"><br>
+                    <label for="date of birth" > date of birth </label><br>
+                    <input type ="date" id="dob" name ="dob" placeholder="enter your date of birth"> <br>
+                    <label for="gender" > gender</label><br>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">   
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label><br>
+                    <label for="phno" > phone no. </label><br>
+                    <input type ="tel" id="phno" name ="phno" placeholder="enter your phone no."><br>
+                    <label for="email" > email </label><br>
+                    <input type ="email" id="email" name ="email" placeholder="enter an email">  <br>                
+<label for="address" > address </label><br>
+                    <textarea id="address" name="address" rows="4" cols="50" placeholder="enter your address"></textarea><br>
+                    <p class=std>Academic Details</p>
+                    <label for="highschool" > High School Name </label><br>
+                    <input type ="text" id="highschool" name ="highschool" placeholder="enter your high school name"><br>
+                    <label for="graduationyear" > Year of Graduation </label><br>
+                    <input type ="number" id="graduationyear" name ="graduationyear" placeholder="enter your year of graduation"><br>
+                    <label for="percentage" > Percentage/CGPA </label><br>
+                    <input type ="text" id="percentage" name ="percentage" placeholder="enter your percentage/CGPA"><br>
+
+  <label for="course">Choose a course:</label>
+  <select id="course" name="course">
+    <option value="">--Select a course--</option>
+    <option value="bca">BCA (Bachelor of Computer Applications)</option>
+    <option value="mca">MCA (Master of Computer Applications)</option>
+    <option value="bba">BBA (Bachelor of Business Administration)</option>
+    <option value="mba">MBA (Master of Business Administration)</option>
+    <option value="btech">B.Tech (Bachelor of Technology)</option>
+    <option value="mtech">M.Tech (Master of Technology)</option>
+    <option value="ba">BA (Bachelor of Arts)</option>
+    <option value="ma">MA (Master of Arts)</option>
+    <option value="bsc">B.Sc (Bachelor of Science)</option>
+    <option value="msc">M.Sc (Master of Science)</option>
+    <option value="bcom">B.Com (Bachelor of Commerce)</option>
+    <option value="mcom">M.Com (Master of Commerce)</option>
+    <option value="llb">LLB (Bachelor of Law)</option>
+    <option value="llm">LLM (Master of Law)</option>
+    <option value="mbbs">MBBS (Bachelor of Medicine & Surgery)</option>
+    <option value="md">MD (Doctor of Medicine)</option>
+    <option value="phd">Ph.D (Doctor of Philosophy)</option>
+    <option value="diploma">Diploma Programs</option>
+    <option value="certificate">Certificate Courses</option>
+  </select><br>
+                <button class="btn" type="submit">Submit </button>   
+                </form>
+            </div>
+            
+
+        </body>
+    </html>
