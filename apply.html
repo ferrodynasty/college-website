@@ -1,68 +1,122 @@
 <!DOCTYPE html>
-    <html lang="en">
-        <head>
-            <Meta charset ="utf-8">
-        <meta name ="viewport" content = "width=device-width, initial-scale=1.0">
-        <title>Application Form</title>  
-        <link rel="stylesheet" href="apply.css">
-        </head>
-        <body>
-            <div class="container">
-                <h2>Application Form</h2>
-            <p class="std">Student Details</p>
-                <form class="form">
-                    <label for =name>Full Name</label><br>
-                    <input type="text" id="name" name="name" placeholder="enter your full name"><br>
-                    <label for="date of birth" > date of birth </label><br>
-                    <input type ="date" id="dob" name ="dob" placeholder="enter your date of birth"> <br>
-                    <label for="gender" > gender</label><br>
-                    <input type="radio" id="male" name="gender" value="male">
-                    <label for="male">Male</label>
-                    <input type="radio" id="female" name="gender" value="female">   
-                    <label for="female">Female</label>
-                    <input type="radio" id="other" name="gender" value="other">
-                    <label for="other">Other</label><br>
-                    <label for="phno" > phone no. </label><br>
-                    <input type ="tel" id="phno" name ="phno" placeholder="enter your phone no."><br>
-                    <label for="email" > email </label><br>
-                    <input type ="email" id="email" name ="email" placeholder="enter an email">  <br>                
-<label for="address" > address </label><br>
-                    <textarea id="address" name="address" rows="4" cols="50" placeholder="enter your address"></textarea><br>
-                    <p class=std>Academic Details</p>
-                    <label for="highschool" > High School Name </label><br>
-                    <input type ="text" id="highschool" name ="highschool" placeholder="enter your high school name"><br>
-                    <label for="graduationyear" > Year of Graduation </label><br>
-                    <input type ="number" id="graduationyear" name ="graduationyear" placeholder="enter your year of graduation"><br>
-                    <label for="percentage" > Percentage/CGPA </label><br>
-                    <input type ="text" id="percentage" name ="percentage" placeholder="enter your percentage/CGPA"><br>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Form – Everhood College</title>
+  <link rel="stylesheet" href="apply.css">
+</head>
+<body>
+  <div class="back-link"><a href="index.html">← Back to Home</a></div>
+  <div class="container">
+    <h2>🎓 Application Form</h2>
+    <p class="subtitle">Complete the form below to apply for admission to Everhood College</p>
 
-  <label for="course">Choose a course:</label>
-  <select id="course" name="course">
-    <option value="">--Select a course--</option>
-    <option value="bca">BCA (Bachelor of Computer Applications)</option>
-    <option value="mca">MCA (Master of Computer Applications)</option>
-    <option value="bba">BBA (Bachelor of Business Administration)</option>
-    <option value="mba">MBA (Master of Business Administration)</option>
-    <option value="btech">B.Tech (Bachelor of Technology)</option>
-    <option value="mtech">M.Tech (Master of Technology)</option>
-    <option value="ba">BA (Bachelor of Arts)</option>
-    <option value="ma">MA (Master of Arts)</option>
-    <option value="bsc">B.Sc (Bachelor of Science)</option>
-    <option value="msc">M.Sc (Master of Science)</option>
-    <option value="bcom">B.Com (Bachelor of Commerce)</option>
-    <option value="mcom">M.Com (Master of Commerce)</option>
-    <option value="llb">LLB (Bachelor of Law)</option>
-    <option value="llm">LLM (Master of Law)</option>
-    <option value="mbbs">MBBS (Bachelor of Medicine & Surgery)</option>
-    <option value="md">MD (Doctor of Medicine)</option>
-    <option value="phd">Ph.D (Doctor of Philosophy)</option>
-    <option value="diploma">Diploma Programs</option>
-    <option value="certificate">Certificate Courses</option>
-  </select><br>
-                <button class="btn" type="submit">Submit </button>   
-                </form>
-            </div>
-            
+    <form>
+      <div class="section-label">Student Details</div>
 
-        </body>
-    </html>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">First Name</label>
+          <input type="text" id="fname" name="fname" placeholder="First name">
+        </div>
+        <div class="form-group">
+          <label for="lname">Last Name</label>
+          <input type="text" id="lname" name="lname" placeholder="Last name">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob">
+        </div>
+        <div class="form-group">
+          <label>Gender</label>
+          <div class="radio-group">
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phno">Phone Number</label>
+          <input type="tel" id="phno" name="phno" placeholder="+91 00000 00000">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="3" placeholder="Enter your full address"></textarea>
+      </div>
+
+      <div class="section-label">Academic Details</div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="highschool">High School Name</label>
+          <input type="text" id="highschool" name="highschool" placeholder="School name">
+        </div>
+        <div class="form-group">
+          <label for="graduationyear">Year of Graduation</label>
+          <input type="number" id="graduationyear" name="graduationyear" placeholder="e.g. 2024" min="1990" max="2030">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="percentage">Percentage / CGPA</label>
+          <input type="text" id="percentage" name="percentage" placeholder="e.g. 85% or 8.5 CGPA">
+        </div>
+        <div class="form-group">
+          <label for="course">Choose a Course</label>
+          <select id="course" name="course">
+            <option value="">-- Select a Course --</option>
+            <optgroup label="Undergraduate">
+              <option value="bca">BCA – Computer Applications</option>
+              <option value="bba">BBA – Business Administration</option>
+              <option value="btech">B.Tech – Technology</option>
+              <option value="ba">BA – Arts</option>
+              <option value="bsc">B.Sc – Science</option>
+              <option value="bcom">B.Com – Commerce</option>
+              <option value="llb">LLB – Law</option>
+              <option value="mbbs">MBBS – Medicine &amp; Surgery</option>
+            </optgroup>
+            <optgroup label="Postgraduate">
+              <option value="mca">MCA – Computer Applications</option>
+              <option value="mba">MBA – Business Administration</option>
+              <option value="mtech">M.Tech – Technology</option>
+              <option value="ma">MA – Arts</option>
+              <option value="msc">M.Sc – Science</option>
+              <option value="mcom">M.Com – Commerce</option>
+              <option value="llm">LLM – Law</option>
+              <option value="md">MD – Medicine</option>
+              <option value="phd">Ph.D – Doctorate</option>
+            </optgroup>
+            <optgroup label="Short-term">
+              <option value="diploma">Diploma Programs</option>
+              <option value="certificate">Certificate Courses</option>
+            </optgroup>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn" type="submit">Submit Application →</button>
+    </form>
+  </div>
+
+  <script>
+    document.querySelector('form').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('✅ Application submitted successfully! We will contact you within 3 business days.');
+    });
+  </script>
+</body>
+</html>

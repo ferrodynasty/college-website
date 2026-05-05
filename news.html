@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News – Everhood College</title>
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🎓 Everhood College</div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    <nav id="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="btn">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <h1>Latest News &amp; Events</h1>
+    <p>Stay updated with everything happening at Everhood College.</p>
+  </div>
+
+  <section class="section-pad">
+    <div style="max-width:1200px;margin:0 auto">
+      <div class="section-title">Recent Updates</div>
+      <p class="section-sub">News, achievements, and announcements from our campus</p>
+      <div class="news-grid">
+        <div class="news-card">
+          <div class="news-img">🏆</div>
+          <div class="news-body">
+            <span class="news-tag">Achievement</span>
+            <h3>Everhood Ranks #3 in National University Rankings 2025</h3>
+            <p>The institution has climbed two spots this year, recognized for research output, faculty quality, and student satisfaction.</p>
+            <div class="news-date">April 12, 2025</div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-img">🎓</div>
+          <div class="news-body">
+            <span class="news-tag">Admissions</span>
+            <h3>Applications Open for 2025–26 Academic Year</h3>
+            <p>Admissions for undergraduate and postgraduate programs are now open. Apply before June 30 for early consideration.</p>
+            <div class="news-date">April 5, 2025</div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-img">🔬</div>
+          <div class="news-body">
+            <span class="news-tag">Research</span>
+            <h3>New AI Research Center Inaugurated on Campus</h3>
+            <p>The Center for Artificial Intelligence and Data Science opens its doors, equipped with GPU clusters and collaboration spaces.</p>
+            <div class="news-date">March 28, 2025</div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-img">🌍</div>
+          <div class="news-body">
+            <span class="news-tag">International</span>
+            <h3>Partnership Signed with 5 European Universities</h3>
+            <p>Student exchange agreements with universities in Germany, France, and the Netherlands open new study-abroad opportunities.</p>
+            <div class="news-date">March 15, 2025</div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-img">🎨</div>
+          <div class="news-body">
+            <span class="news-tag">Events</span>
+            <h3>Annual Cultural Festival "Everfest 2025" Announced</h3>
+            <p>The three-day cultural extravaganza returns with music, drama, art, and food from 40+ student clubs. Dates: May 10–12.</p>
+            <div class="news-date">March 10, 2025</div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-img">💼</div>
+          <div class="news-body">
+            <span class="news-tag">Placement</span>
+            <h3>Campus Placements 2025: Record 95% Placement Rate</h3>
+            <p>Over 120 companies visited campus this year. Highest package offered: ₹42 LPA. Average package: ₹8.5 LPA.</p>
+            <div class="news-date">February 28, 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section"><span class="logo-footer">🎓 Everhood College</span><p>800 388 80 90</p><p>everhood@xyz.com</p><div class="social-icons"><span>🔵</span><span>🟣</span><span>🔗</span></div></div>
+      <div class="footer-section"><h3>About</h3><a href="about.html">About Us</a><a href="contact.html">Contact</a></div>
+      <div class="footer-section"><h3>Programs</h3><a href="programs.html">All Programs</a><a href="apply.html">Apply Now</a></div>
+      <div class="footer-section"><h3>Links</h3><a href="news.html">News</a><a href="login.html">Student Portal</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 1927 Everhood College. All Rights Reserved.</p></div>
+  </footer>
+  <script>
+    const btn = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    btn.addEventListener('click', () => { btn.classList.toggle('open'); nav.classList.toggle('open'); });
+  </script>
+</body>
+</html>

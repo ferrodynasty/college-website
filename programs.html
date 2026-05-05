@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programs – Everhood College</title>
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🎓 Everhood College</div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    <nav id="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="btn">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <h1>Academic Programs</h1>
+    <p>Explore 200+ programs across 12 faculties designed to shape your career and your world.</p>
+  </div>
+
+  <section class="section-pad">
+    <div style="max-width:1200px;margin:0 auto">
+      <div class="section-title">Undergraduate Programs</div>
+      <p class="section-sub">Four-year degrees that build deep expertise and broad perspective</p>
+      <div class="cards-grid">
+        <div class="card"><div class="icon">💻</div><h3>B.Tech / BCA</h3><p>Computer Science, AI & ML, Cybersecurity, Data Science, Information Technology, and Software Engineering.</p><div style="margin-top:14px"><span class="prog-tag">4 Years</span><span class="prog-tag">Full-time</span></div></div>
+        <div class="card"><div class="icon">💼</div><h3>BBA / B.Com</h3><p>Business Administration, Commerce, Marketing, Finance, Human Resources, and Entrepreneurship.</p><div style="margin-top:14px"><span class="prog-tag">3 Years</span><span class="prog-tag">Full-time</span></div></div>
+        <div class="card"><div class="icon">🔬</div><h3>B.Sc</h3><p>Physics, Chemistry, Biology, Mathematics, Biotechnology, Environmental Science, and Forensics.</p><div style="margin-top:14px"><span class="prog-tag">3 Years</span><span class="prog-tag">Full-time</span></div></div>
+        <div class="card"><div class="icon">📚</div><h3>BA</h3><p>English Literature, History, Psychology, Sociology, Political Science, Philosophy, and Media Studies.</p><div style="margin-top:14px"><span class="prog-tag">3 Years</span><span class="prog-tag">Full-time</span></div></div>
+        <div class="card"><div class="icon">⚖️</div><h3>LLB</h3><p>Constitutional Law, Criminal Law, Corporate Law, International Law, and Human Rights Law.</p><div style="margin-top:14px"><span class="prog-tag">3 Years</span><span class="prog-tag">Full-time</span></div></div>
+        <div class="card"><div class="icon">🏥</div><h3>MBBS</h3><p>Medicine & Surgery with clinical rotations at our affiliated teaching hospitals and research institutes.</p><div style="margin-top:14px"><span class="prog-tag">5.5 Years</span><span class="prog-tag">Full-time</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="padding-top:0">
+    <div style="max-width:1200px;margin:0 auto">
+      <div class="section-title">Postgraduate Programs</div>
+      <p class="section-sub">Advanced degrees for professionals and researchers</p>
+      <div class="cards-grid">
+        <div class="card"><div class="icon">🤖</div><h3>M.Tech / MCA</h3><p>Advanced Computing, Machine Learning, Cloud Architecture, Robotics, and Embedded Systems.</p><div style="margin-top:14px"><span class="prog-tag">2 Years</span><span class="prog-tag">Full-time</span></div></div>
+        <div class="card"><div class="icon">📈</div><h3>MBA</h3><p>General Management, Finance, Marketing, Supply Chain, International Business, and Fintech.</p><div style="margin-top:14px"><span class="prog-tag">2 Years</span><span class="prog-tag">Full-time</span></div></div>
+        <div class="card"><div class="icon">🎓</div><h3>Ph.D Programs</h3><p>Research doctorates across all disciplines with full funding, stipends, and world-class lab access.</p><div style="margin-top:14px"><span class="prog-tag">3–5 Years</span><span class="prog-tag">Research</span></div></div>
+        <div class="card"><div class="icon">📜</div><h3>Certificate &amp; Diploma</h3><p>Short-term professional certifications in Digital Marketing, Web Dev, Data Analytics, and more.</p><div style="margin-top:14px"><span class="prog-tag">6–12 Months</span><span class="prog-tag">Flexible</span></div></div>
+      </div>
+      <div style="text-align:center;margin-top:40px">
+        <a href="apply.html" class="btna">Apply for a Program</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section"><span class="logo-footer">🎓 Everhood College</span><p>800 388 80 90</p><p>everhood@xyz.com</p><div class="social-icons"><span>🔵</span><span>🟣</span><span>🔗</span></div></div>
+      <div class="footer-section"><h3>About</h3><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="#">Privacy Policy</a></div>
+      <div class="footer-section"><h3>Programs</h3><a href="programs.html">All Programs</a><a href="apply.html">Apply Now</a></div>
+      <div class="footer-section"><h3>Links</h3><a href="news.html">News</a><a href="login.html">Student Portal</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 1927 Everhood College. All Rights Reserved.</p></div>
+  </footer>
+  <script>
+    const btn = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    btn.addEventListener('click', () => { btn.classList.toggle('open'); nav.classList.toggle('open'); });
+  </script>
+</body>
+</html>

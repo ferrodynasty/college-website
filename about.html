@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – Everhood College</title>
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🎓 Everhood College</div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    <nav id="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="btn">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <h1>About Everhood College</h1>
+    <p>A century of excellence, innovation, and purpose-driven education.</p>
+  </div>
+
+  <section class="section-pad">
+    <div style="max-width:1200px;margin:0 auto">
+      <div class="section-title">Our Story</div>
+      <p class="section-sub">From humble beginnings to a world-class institution</p>
+      <div class="welcome">
+        <div class="text">
+          <h2>Our History</h2>
+          <p>Founded in 1927 by visionary educators, Everhood College began as a small liberal arts school with just 200 students. Over the decades, it has grown into a comprehensive university offering over 200 programs across 12 faculties. Our Gothic stone buildings — now a heritage landmark — stand alongside state-of-the-art research centers and innovation labs.</p>
+        </div>
+        <div class="text">
+          <h2>Our Vision</h2>
+          <p>We envision a world where every student has the tools to drive meaningful change. Everhood College nurtures critical thinkers, compassionate leaders, and creative problem-solvers who go on to shape industries, communities, and futures — locally and globally.</p>
+        </div>
+        <div class="text">
+          <h2>Our Values</h2>
+          <p>Integrity, curiosity, inclusion, and excellence are at the heart of everything we do. We believe education is transformative — not just for individuals, but for societies. Every program, every initiative, every decision is guided by our commitment to these values.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-row">
+    <div class="stat"><div class="stat-num">1927</div><div class="stat-label">Year Founded</div></div>
+    <div class="stat"><div class="stat-num">12,000+</div><div class="stat-label">Students</div></div>
+    <div class="stat"><div class="stat-num">800+</div><div class="stat-label">Faculty Members</div></div>
+    <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Countries Represented</div></div>
+  </div>
+
+  <section class="section-pad">
+    <div style="max-width:1200px;margin:0 auto">
+      <div class="section-title">Leadership</div>
+      <p class="section-sub">Meet the people guiding Everhood's future</p>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="icon">👨‍💼</div>
+          <h3>Dr. Rajesh Sharma</h3>
+          <p>Vice Chancellor — 20+ years in academic leadership and research policy. Former advisor to the Ministry of Education.</p>
+        </div>
+        <div class="card">
+          <div class="icon">👩‍🔬</div>
+          <h3>Prof. Anita Verma</h3>
+          <p>Dean of Sciences — Pioneer in biotechnology research, recipient of the National Science Excellence Award 2021.</p>
+        </div>
+        <div class="card">
+          <div class="icon">👨‍⚖️</div>
+          <h3>Mr. Suresh Patel</h3>
+          <p>Registrar — Oversees academic administration, student affairs, and institutional compliance with 15+ years of experience.</p>
+        </div>
+        <div class="card">
+          <div class="icon">👩‍🎓</div>
+          <h3>Dr. Priya Singh</h3>
+          <p>Dean of Students — Champion of student welfare, mental health initiatives, and inclusive campus culture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <span class="logo-footer">🎓 Everhood College</span>
+        <p>800 388 80 90</p>
+        <p>everhood@xyz.com</p>
+        <div class="social-icons"><span>🔵</span><span>🟣</span><span>🔗</span></div>
+      </div>
+      <div class="footer-section"><h3>About</h3><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="#">Privacy Policy</a></div>
+      <div class="footer-section"><h3>Programs</h3><a href="programs.html">All Programs</a><a href="apply.html">Apply Now</a></div>
+      <div class="footer-section"><h3>Links</h3><a href="news.html">News</a><a href="login.html">Student Portal</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 1927 Everhood College. All Rights Reserved.</p></div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    btn.addEventListener('click', () => { btn.classList.toggle('open'); nav.classList.toggle('open'); });
+  </script>
+</body>
+</html>

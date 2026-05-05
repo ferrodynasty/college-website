@@ -1,37 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Login</title>
-    <link rel="stylesheet" href="login.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login – Everhood College</title>
+  <link rel="stylesheet" href="login.css">
 </head>
 <body>
+  <div class="container">
+    <div class="logo-sm">🎓 Everhood College</div>
+    <h2>Welcome Back</h2>
+    <p class="sub">Log in to your student, faculty, or admin portal</p>
 
-    <div class="container">
-        <h2>Login</h2>
+    <form>
+      <label for="role">Login As</label>
+      <select id="role" required>
+        <option value="">-- Select Role --</option>
+        <option value="student">Student</option>
+        <option value="faculty">Faculty Member</option>
+        <option value="admin">Administrator</option>
+      </select>
 
-        <form>
-            <label for="role">Login As:</label>
-            <select id="role" required>
-                <option value="">-- Select Role --</option>
-                <option value="student">Student</option>
-                <option value="faculty">Faculty Member</option>
-                <option value="admin">Administrator</option>
-            </select>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your full name" required>
 
-            <label>Name:</label>
-            <input type="text" placeholder="Enter your full name" required>
+      <label for="id">ID / Roll Number</label>
+      <input type="text" id="id" placeholder="Enter your ID" required>
 
-            <label>ID:</label>
-            <input type="text" placeholder="Enter your ID" required>
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
 
-            <label>Password:</label>
-            <input type="password" placeholder="Enter your password" required>
+      <button class="btn" type="submit">Login →</button>
+    </form>
 
-            <button class="btn" type="submit">Login</button>
-        </form>
+    <div class="links">
+      <a href="#">Forgot Password?</a>
+      <a href="apply.html">New? Apply Now</a>
     </div>
+  </div>
 
+  <script>
+    document.querySelector('form').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('🔐 Login successful! Redirecting to dashboard...');
+    });
+  </script>
 </body>
 </html>
